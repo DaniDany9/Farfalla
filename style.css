@@ -1,0 +1,30 @@
+*{
+    color:rgb(0, 0, 0);
+    
+}
+
+h1{
+    font-size: 100px; 
+}
+
+p{
+    font-size: 55px;
+}
+
+header{
+    background-color:rgb(181, 128, 224);
+    color:rgb(181, 128, 224);
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 8%;
+    font-size: 30px;
+    
+}
+
+nav a{
+    color:rgb(255, 255, 255);
+    text-decoration:none;
+    margin-left:30px;
+    font-weight: bold;
+}
